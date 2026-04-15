@@ -1,0 +1,34 @@
+cat > .gitignore << 'EOF'
+# 依赖目录（核心！）
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# 编译输出
+dist/
+build/
+out/
+
+# 日志文件
+*.log
+logs/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# IDE 配置（可选）
+.idea/
+.vscode/
+*.swp
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+
+# 缓存
+.cache/
+*.pyc
+__pycache__/
+EOF
